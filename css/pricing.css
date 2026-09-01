@@ -1,0 +1,135 @@
+/* =====================================================
+   PRICING
+===================================================== */
+.price-grid {
+  max-width:
+    950px;
+  margin:
+    auto;
+  display:
+    grid;
+  grid-template-columns:
+    repeat(3,1fr);
+  gap:
+    24px;
+}
+.price-card {
+  display:
+    flex;
+  flex-direction:
+    column;
+  padding:
+    42px 27px;
+  border:
+    1px solid var(--border);
+  border-radius:
+    18px;
+  background:
+    var(--surface);
+  transition:
+    .25s ease;
+}
+.price-card:hover {
+  transform:
+    translateY(-4px);
+  border-color:
+    rgba(42,163,244,.55);
+}
+.featured-plan {
+  border-color:
+    rgba(42,163,244,.55);
+}
+.plan-name-row {
+  display:
+    flex;
+  align-items:
+    center;
+  gap:
+    10px;
+  margin-bottom:
+    24px;
+}
+.plan-name {
+  color:
+    var(--text);
+  font-size:
+    13px;
+  font-weight:
+    700;
+  text-transform:
+    uppercase;
+}
+.plan-badge {
+  padding:
+    4px 10px;
+  border-radius:
+    999px;
+  background:
+    var(--blue);
+  color:
+    white;
+  font-size:
+    10px;
+  font-weight:
+    700;
+}
+.plan-price {
+  color:
+    var(--blue-light);
+  font-size:
+    34px;
+  font-weight:
+    700;
+}
+.plan-price span {
+  color:
+    var(--grey);
+  font-size:
+    13px;
+}
+.plan-desc {
+  margin-top:
+    3px;
+  margin-bottom:
+    25px;
+  color:
+    var(--grey-light);
+  font-size:
+    13px;
+}
+.price-list {
+  flex:
+    1;
+  display:
+    flex;
+  flex-direction:
+    column;
+  gap:
+    18px;
+  margin-bottom:
+    35px;
+}
+.price-list li {
+  color:
+    var(--text);
+  font-size:
+    13px;
+  font-weight:
+    600;
+}
+.plan-cta {
+  padding:
+    13px;
+  text-align:
+    center;
+  border-radius:
+    999px;
+  background:
+    var(--blue);
+  color:
+    white;
+  font-size:
+    14px;
+  font-weight:
+    700;
+}

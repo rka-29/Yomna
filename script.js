@@ -222,3 +222,29 @@ currentLang==='ar'?'انضم لقائمة الانتظار':'Join Waitlist';
 },2500);
 });
 }
+
+// CONTACT FORM
+const contactSubmit=document.getElementById('contactSubmit');
+if(contactSubmit){
+contactSubmit.addEventListener('click',()=>{
+const fields=document.querySelectorAll('.contact-field input,.contact-field textarea');
+let allFilled=true;
+fields.forEach(field=>{
+if(!field.value.trim()){
+allFilled=false;
+field.focus();
+}
+});
+if(!allFilled)return;
+const label=contactSubmit.querySelector('span');
+if(label){
+label.textContent=currentLang==='ar'?'تم الإرسال ✓':'Message Sent ✓';
+}
+fields.forEach(field=>{field.value='';});
+setTimeout(()=>{
+if(label){
+label.textContent=currentLang==='ar'?'إرسال الرسالة':'Send Message';
+}
+},2500);
+});
+}

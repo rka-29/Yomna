@@ -1,0 +1,42 @@
+/* =====================================================
+   VARIABLES
+===================================================== */
+:root {
+  --bg: #ffffff;
+  --surface: #f6f9fc;
+  --surface-alt: #eef3f8;
+  --text: #0c1b2a;
+  --blue: #2aa3f4;
+  --blue-light: #1c8ee0;
+  --blue-soft: #d6effe;
+  --white: #ffffff;
+  --grey: #55677a;
+  --grey-light: #33414f;
+  --border: rgba(12,27,42,0.10);
+  --border-strong: rgba(12,27,42,0.16);
+  --ghost-bg: rgba(12,27,42,.045);
+  --nav-scrolled-bg: rgba(255,255,255,.86);
+  --shadow-soft: rgba(12,27,42,.18);
+  --btn-dark-bg: #0c1b2a;
+  --btn-dark-text: #ffffff;
+  color-scheme: light;
+  transition: background .3s ease, color .3s ease;
+}
+[data-theme="dark"] {
+  --bg: #0a1420;
+  --surface: rgba(255,255,255,.03);
+  --surface-alt: rgba(255,255,255,.02);
+  --text: #eef4fa;
+  --blue-light: #57b8ff;
+  --blue-soft: rgba(42,163,244,.16);
+  --grey: #93a4b8;
+  --grey-light: #b9c6d6;
+  --border: rgba(255,255,255,0.14);
+  --border-strong: rgba(255,255,255,0.22);
+  --ghost-bg: rgba(255,255,255,.06);
+  --nav-scrolled-bg: rgba(0,0,0,.86);
+  --shadow-soft: rgba(0,0,0,.45);
+  --btn-dark-bg: #0c1b2a;
+  --btn-dark-text: #ffffff;
+  color-scheme: dark;
+}

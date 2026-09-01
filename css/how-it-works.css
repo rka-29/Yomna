@@ -1,0 +1,127 @@
+/* =====================================================
+   HOW IT WORKS
+===================================================== */
+.how-layout {
+  display:
+    grid;
+  grid-template-columns:
+    .85fr 1.15fr;
+  gap:
+    65px;
+}
+.how-intro {
+  position:
+    sticky;
+  top:
+    120px;
+  align-self:
+    start;
+}
+.how-intro h2 {
+  max-width:
+    400px;
+  color:
+    var(--text);
+  font-size:
+    42px;
+  line-height:
+    1.16;
+}
+.how-intro p {
+  max-width:
+    360px;
+  margin-top:
+    21px;
+  color:
+    var(--grey);
+  line-height:
+    1.7;
+}
+.timeline {
+  position:
+    relative;
+}
+.timeline::before{content:"";position:absolute;inset-inline-start:23px;top:20px;bottom:24px;width:2px;background:var(--border-strong);}
+.tl-item{position:relative;display:flex;gap:27px;padding-bottom:35px;}
+.tl-item:last-child{padding-bottom:0;}
+.tl-num{position:relative;z-index:2;width:48px;height:48px;flex-shrink:0;display:flex;align-items:center;justify-content:center;border-radius:50%;background:linear-gradient(145deg,#57b8ff 0%,#2a9af0 45%,#1671b8 100%);color:#fff;font-size:18px;font-weight:700;box-shadow:0 0 0 6px var(--bg),inset -8px -8px 15px rgba(0,60,110,.22),inset 5px 5px 11px rgba(200,235,255,.35);}
+.tl-item:last-child .tl-num::after{content:"";position:absolute;top:48px;left:50%;width:12px;height:220px;transform:translateX(-50%);background:var(--bg);z-index:-1;}
+.tl-card {
+  flex:
+    1;
+  display:
+    flex;
+  align-items:
+    center;
+  gap:
+    23px;
+  padding:
+    25px;
+  border:
+    1px solid var(--border);
+  border-radius:
+    18px;
+  background:
+    var(--surface);
+}
+.tl-visual {
+  width:
+    215px;
+  height:
+    165px;
+  display:
+    flex;
+  align-items:
+    center;
+  justify-content:
+    center;
+  flex-shrink:
+    0;
+  overflow:
+    hidden;
+}
+.tl-visual img {
+  max-width:
+    85%;
+  max-height:
+    85%;
+  object-fit:
+    contain;
+}
+.tl-visual-zoom img {
+  max-width:
+    135%;
+  max-height:
+    135%;
+}
+.tl-visual-step3 img {
+  max-width: 108%;
+  max-height: 108%;
+  object-fit: contain;
+}
+.tl-text {
+  flex:
+    1;
+}
+.tl-title {
+  display:
+    block;
+  margin-bottom:
+    12px;
+  color:
+    var(--text);
+  font-size:
+    23px;
+  font-weight:
+    700;
+  letter-spacing:
+    .01em;
+}
+.tl-text p {
+  color:
+    var(--grey);
+  font-size:
+    18px;
+  line-height:
+    1.65;
+}

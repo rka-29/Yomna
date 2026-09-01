@@ -1,0 +1,94 @@
+/* =====================================================
+   FEATURES
+===================================================== */
+.features {
+  background:
+    var(--bg);
+}
+.features .kicker{font-size:17px;font-weight:800;letter-spacing:.13em;}
+.feature-grid {
+  display:
+    grid;
+  grid-template-columns:
+    repeat(2,1fr);
+  gap:
+    24px;
+}
+.feature-card {
+  padding:
+    29px 29px 33px;
+  background:
+    var(--surface);
+  border:
+    1px solid
+    var(--border);
+  border-radius:
+    22px;
+  transition:
+    border-color .3s ease,
+    transform .3s ease;
+}
+.feature-card:hover {
+  border-color:
+    rgba(42,163,244,.45);
+  transform:
+    translateY(-3px);
+}
+.feature-visual {
+  height:
+    230px;
+  display:
+    flex;
+  align-items:
+    center;
+  justify-content:
+    center;
+  margin-bottom:
+    28px;
+  overflow:
+    hidden;
+}
+.feature-visual img {
+  max-width:
+    90%;
+  max-height:
+    94%;
+  width:
+    auto;
+  height:
+    auto;
+  object-fit:
+    contain;
+}
+.f-title {
+  display:
+    block;
+  margin-bottom:
+    13px;
+  text-align:
+    center;
+  color:
+    var(--text);
+  font-size:
+    14px;
+  font-weight:
+    700;
+  letter-spacing:
+    .07em;
+  text-transform:
+    uppercase;
+}
+.feature-card p {
+  max-width:
+    400px;
+  margin:
+    auto;
+  text-align:
+    center;
+  color:
+    var(--grey);
+  font-size:
+    15px;
+  line-height:
+    1.65;
+}

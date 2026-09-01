@@ -1,0 +1,272 @@
+/* =====================================================
+   HERO
+===================================================== */
+.hero {
+  position:
+    relative;
+  min-height:
+    100vh;
+  padding:
+    175px 0 0;
+  overflow:
+    hidden;
+  /*
+     SAME PDF BACKGROUND STYLE
+     More blue on BOTH SIDES.
+     Black remains strongest in the CENTER.
+  */
+  background:
+    radial-gradient(
+      ellipse 63% 120% at -8% 48%,
+      #7cc7fb 0%,
+      #a4d8fc 18%,
+      #cde9fd 34%,
+      #e9f5fe 51%,
+      rgba(233, 245, 254, .4) 66%,
+      transparent 79%
+    ),
+    radial-gradient(
+      ellipse 63% 120% at 108% 48%,
+      #7cc7fb 0%,
+      #a4d8fc 18%,
+      #cde9fd 34%,
+      #e9f5fe 51%,
+      rgba(233, 245, 254, .4) 66%,
+      transparent 79%
+    ),
+    var(--bg);
+}
+[data-theme="dark"] .hero {
+  background:
+    radial-gradient(
+      ellipse 63% 120% at -8% 48%,
+      #31a9f4 0%,
+      #248dcc 18%,
+      #176594 34%,
+      #0a3859 51%,
+      rgba(4, 25, 40, .55) 66%,
+      transparent 79%
+    ),
+    radial-gradient(
+      ellipse 63% 120% at 108% 48%,
+      #31a9f4 0%,
+      #248dcc 18%,
+      #176594 34%,
+      #0a3859 51%,
+      rgba(4, 25, 40, .55) 66%,
+      transparent 79%
+    ),
+    #0a1420;
+}
+/* BLACK BACKGROUND FOR EVERYTHING AFTER THE HERO (dark mode) */
+[data-theme="dark"] body {
+  background: #000000;
+}
+[data-theme="dark"] .features {
+  background: #000000;
+}
+/* ADDITIONAL BLUE GLOW */
+.hero::before {
+  content:
+    "";
+  position:
+    absolute;
+  inset:
+    0;
+  pointer-events:
+    none;
+  background:
+    linear-gradient(
+      90deg,
+      rgba(42,163,244,.10) 0%,
+      rgba(255,255,255,0) 34%,
+      rgba(255,255,255,0) 66%,
+      rgba(42,163,244,.10) 100%
+    );
+}
+.hero-inner {
+  position:
+    relative;
+  z-index:
+    2;
+  text-align:
+    center;
+}
+/* HERO TITLE */
+.hero h1 {
+  max-width:
+    900px;
+  margin:
+    0 auto;
+  color:
+    var(--text);
+  font-size:
+    clamp(
+      42px,
+      5.4vw,
+      70px
+    );
+  font-weight:
+    700;
+  line-height:
+    1.08;
+  letter-spacing:
+    -0.035em;
+  opacity:
+    0;
+  animation:
+    heroUp .8s ease .1s forwards;
+}
+.hero h1 .accent {
+  background:
+    linear-gradient(
+      90deg,
+      #1c8ee0,
+      #4fb3f5
+    );
+  -webkit-background-clip:
+    text;
+  background-clip:
+    text;
+  color:
+    transparent;
+}
+/* HERO DESCRIPTION */
+.hero .lead {
+  max-width:
+    610px;
+  margin:
+    27px auto 0;
+  color:
+    var(--grey);
+  font-size:
+    17px;
+  line-height:
+    1.65;
+  opacity:
+    0;
+  animation:
+    heroUp .8s ease .2s forwards;
+}
+/* HERO BUTTONS */
+.hero-actions {
+  display:
+    flex;
+  justify-content:
+    center;
+  align-items:
+    center;
+  flex-wrap:
+    wrap;
+  gap:
+    15px;
+  margin-top:
+    37px;
+  opacity:
+    0;
+  animation:
+    heroUp .8s ease .3s forwards;
+}
+.btn {
+  display:
+    inline-flex;
+  align-items:
+    center;
+  justify-content:
+    center;
+  gap:
+    12px;
+  padding:
+    14px 25px;
+  border-radius:
+    999px;
+  font-size:
+    15px;
+  font-weight:
+    700;
+  transition:
+    .25s ease;
+}
+.btn-primary {
+  background:
+    var(--blue);
+  color:
+    #ffffff;
+}
+.btn-primary:hover {
+  transform:
+    translateY(-2px);
+  box-shadow:
+    0 14px 35px
+    rgba(42,163,244,.30);
+}
+.btn-ghost {
+  color:
+    var(--text);
+  background:
+    var(--ghost-bg);
+  border:
+    1px solid
+    var(--border-strong);
+}
+.btn-ghost:hover {
+  background:
+    rgba(128,150,175,.16);
+  transform:
+    translateY(-2px);
+}
+.play {
+  display:
+    inline-flex;
+  align-items:
+    center;
+  justify-content:
+    center;
+  width:
+    19px;
+  height:
+    19px;
+  border:
+    1px solid var(--text);
+  border-radius:
+    50%;
+  font-size:
+    8px;
+}
+/* HERO IMAGE */
+.hero-visual {
+  position:
+    relative;
+  margin-top:
+    72px;
+  display:
+    flex;
+  justify-content:
+    center;
+  opacity:
+    0;
+  animation:
+    heroUp 1s ease .4s forwards;
+}
+.hero-shot {
+  width:
+    100%;
+  max-width:
+    970px;
+  height:
+    auto;
+}
+@keyframes heroUp {
+  from {
+    opacity:
+      0;
+    transform:
+      translateY(20px);
+  }
+  to {
+    opacity:
+      1;
+    transform:
+      translateY(0);
+  }
+}

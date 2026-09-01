@@ -1,0 +1,55 @@
+/* =====================================================
+   INTEGRATIONS
+===================================================== */
+.integration-head {
+  margin-inline-start:
+    0;
+  text-align:
+    start;
+}
+.integ-row {
+  display:
+    flex;
+  gap:
+    22px;
+  flex-wrap:
+    wrap;
+}
+.integ-card{width:212px;padding:42px 22px 32px;display:flex;flex-direction:column;align-items:center;gap:22px;border:1px solid var(--border);border-radius:17px;opacity:0;transform:translateY(28px) scale(.93);transition:border-color .25s ease,box-shadow .25s ease;background:var(--surface);}
+.integ-card.soon{opacity:.45;}
+.integrations.animate-integrations .integ-card{animation:integrationPop .75s cubic-bezier(.18,.9,.28,1.15) forwards;}
+.integrations.animate-integrations .integ-card:nth-child(1){animation-delay:.05s;}
+.integrations.animate-integrations .integ-card:nth-child(2){animation-delay:.16s;}
+.integrations.animate-integrations .integ-card:nth-child(3){animation-delay:.27s;}
+.integrations.animate-integrations .integ-card:nth-child(4){animation-delay:.38s;}
+.integrations.animate-integrations .integ-card:nth-child(5){animation-delay:.49s;}
+.integrations.animate-integrations .integ-card:hover{transform:translateY(-7px) scale(1.025);border-color:rgba(42,163,244,.72);box-shadow:0 18px 34px rgba(42,163,244,.16);}
+@keyframes integrationPop{0%{opacity:0;transform:translateY(30px) scale(.92);}55%{opacity:1;transform:translateY(-14px) scale(1.065);}78%{transform:translateY(4px) scale(.985);}100%{opacity:1;transform:translateY(0) scale(1);}}
+.ic-box {
+  width:
+    76px;
+  height:
+    76px;
+  display:
+    flex;
+  align-items:
+    center;
+  justify-content:
+    center;
+}
+.ic-box img {
+  width:
+    100%;
+  height:
+    100%;
+  object-fit:
+    contain;
+}
+.integ-card span {
+  color:
+    var(--text);
+  font-size:
+    18px;
+  font-weight:
+    700;
+}
