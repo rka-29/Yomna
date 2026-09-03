@@ -84,6 +84,12 @@
   border: 1px solid var(--border);
   border-radius: 18px;
   background: var(--surface);
+  transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+}
+.contact-info-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--blue);
+  box-shadow: 0 20px 40px var(--shadow-soft);
 }
 .contact-info-icon {
   display: inline-flex;
@@ -92,9 +98,15 @@
   width: 42px;
   height: 42px;
   border-radius: 12px;
-  background: var(--blue-soft);
+  background: linear-gradient(135deg, var(--blue-soft), rgba(42,163,244,.04));
+  box-shadow: inset 0 0 0 1px var(--border);
+  color: var(--blue);
   font-size: 18px;
   margin-bottom: 14px;
+  transition: transform .35s cubic-bezier(.34,1.56,.64,1);
+}
+.contact-info-card:hover .contact-info-icon {
+  transform: scale(1.12) rotate(-6deg);
 }
 .contact-info-card h3 {
   color: var(--text);
@@ -184,9 +196,29 @@
   margin: 0 auto;
   text-align: center;
   padding: 50px 36px;
-  border: 1px solid var(--border);
+  border: 1.5px dashed var(--border-strong);
   border-radius: 22px;
   background: var(--surface);
+  transition: border-color .3s ease;
+}
+.careers-empty:hover {
+  border-color: var(--blue);
+}
+.careers-empty-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  background: linear-gradient(135deg, var(--blue-soft), rgba(42,163,244,.04));
+  color: var(--blue);
+  animation: careersFloat 3.2s ease-in-out infinite;
+}
+@keyframes careersFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
 }
 .careers-empty h2 {
   color: var(--text);

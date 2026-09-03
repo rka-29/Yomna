@@ -1,0 +1,110 @@
+/* =====================================================
+   ABOUT
+===================================================== */
+.about-mission {
+  background: var(--bg);
+  padding: 20px 0 100px;
+}
+.about-mission-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+.about-mission-visual {
+  position: relative;
+  border-radius: 26px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  box-shadow: 0 30px 60px var(--shadow-soft);
+}
+.about-mission-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.about-mission-text .kicker {
+  display: inline-block;
+  margin-bottom: 14px;
+}
+.about-mission-text h2 {
+  color: var(--text);
+  font-size: clamp(26px, 3.4vw, 36px);
+  line-height: 1.22;
+  margin-bottom: 20px;
+}
+.about-mission-text p {
+  color: var(--grey);
+  font-size: 15.5px;
+  line-height: 1.75;
+}
+.about-mission-text p + p {
+  margin-top: 16px;
+}
+.about-values {
+  background: var(--surface-alt);
+  padding: 100px 0;
+}
+.about-values-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+.about-values-grid .contact-info-card {
+  background: var(--bg);
+}
+.about-cta {
+  background: linear-gradient(160deg, var(--blue-light) 0%, var(--btn-dark-bg) 100%);
+  padding: 90px 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.about-cta::before {
+  content: "";
+  position: absolute;
+  inset: -40% -10%;
+  background: radial-gradient(ellipse 50% 60% at 50% 0%, rgba(255,255,255,.16), transparent 70%);
+  pointer-events: none;
+  animation: aboutGlow 6s ease-in-out infinite;
+}
+@keyframes aboutGlow {
+  0%, 100% { opacity: .6; transform: translateY(0); }
+  50% { opacity: 1; transform: translateY(12px); }
+}
+.about-cta-inner {
+  position: relative;
+  z-index: 1;
+  max-width: 560px;
+  margin: 0 auto;
+}
+.about-cta h2 {
+  color: var(--white);
+  font-size: clamp(28px, 4vw, 40px);
+  font-family: 'Poppins', 'Segoe UI', sans-serif;
+  font-weight: 700;
+  letter-spacing: -.5px;
+  margin-bottom: 14px;
+}
+.about-cta p {
+  color: rgba(255,255,255,.82);
+  font-size: 16px;
+  margin-bottom: 32px;
+}
+@media (max-width: 900px) {
+  .about-mission-grid {
+    grid-template-columns: 1fr;
+  }
+  .about-mission-visual {
+    order: -1;
+  }
+  .about-values-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 650px) {
+  .about-values-grid {
+    grid-template-columns: 1fr;
+  }
+}

@@ -71,9 +71,11 @@
   -webkit-mask-size: contain;
   mask-size: contain;
 }
-.store-icon-android {
-  -webkit-mask-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><path d='M99.6 130.1l231.1 133.4-52.2 52.2L47.9 182.4c-3.6-6.9-3.6-15.1 0-21.9L99.6 130.1zM32 168.5v175c0 8.5 3.4 16.6 9.4 22.6l180.4-127.6L41.4 145.9C35.4 151.9 32 160 32 168.5zM278.5 278.5l52.2 52.2L99.6 464.1l-51.7-30.8c-3.6-6.9-3.6-15.1 0-21.9l230.6-132.9zM470.6 145.9L349.4 218.5l180.4 127.6c6-6 9.4-14.1 9.4-22.6v-175c0-8.5-3.4-16.6-9.4-22.6z'/></svg>");
-  mask-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><path d='M99.6 130.1l231.1 133.4-52.2 52.2L47.9 182.4c-3.6-6.9-3.6-15.1 0-21.9L99.6 130.1zM32 168.5v175c0 8.5 3.4 16.6 9.4 22.6l180.4-127.6L41.4 145.9C35.4 151.9 32 160 32 168.5zM278.5 278.5l52.2 52.2L99.6 464.1l-51.7-30.8c-3.6-6.9-3.6-15.1 0-21.9l230.6-132.9zM470.6 145.9L349.4 218.5l180.4 127.6c6-6 9.4-14.1 9.4-22.6v-175c0-8.5-3.4-16.6-9.4-22.6z'/></svg>");
+.store-icon-svg {
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+  object-fit: contain;
 }
 .store-text {
   display: flex;
